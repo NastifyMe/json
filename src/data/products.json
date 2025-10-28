@@ -1,0 +1,41 @@
+{
+    "products": [
+        {
+            "title": "Wireless Headphones",
+            "price": "59.99",
+            "image": "https://www.prohavit.com/cdn/shop/files/I62Gold-1.jpg?v=1719485047&width=1200"
+        },
+        {
+            "title": "Smartwatch",
+            "price": "129.99",
+            "image": "https://m.media-amazon.com/images/I/61ksrJ2LsgL._AC_SY300_SX300_QL70_ML2_.jpg"
+        },
+        {
+            "title": "Gaming Mouse",
+            "price": "39.99",
+            "image": "https://m.media-amazon.com/images/I/61Mk3YqYHpL._AC_SY300_SX300_QL70_FMwebp_.jpg"
+        },
+        {
+            "title": "Mechanical Keyboard",
+            "price": "89.99",
+            "image": "https://www.popsci.com/wp-content/uploads/2022/02/12/mechanical-keyboard-with-rbg.jpg"
+        }
+    ],
+
+    "favoriteProduct": [
+        {
+            "title": "Smartwatch",
+            "price": "129.99",
+            "image": "https://m.media-amazon.com/images/I/61ksrJ2LsgL._AC_SY300_SX300_QL70_ML2_.jpg"
+        }
+    ],
+
+    "user": [
+        {
+            "name": "Anonimus",
+            "password": "qwerty",
+            "login": "12345"
+        }
+    ]
+
+}
